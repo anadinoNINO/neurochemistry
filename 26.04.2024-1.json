@@ -1,0 +1,25 @@
+{
+    "name": "Debra Clayton",
+    "age": 96,
+    "address": {
+        "street": "Jennifer Mews",
+        "city": "Port Jenniferbury",
+        "state": "California",
+        "zip": "89341"
+    },
+    "contact": {
+        "phone": "577-524-5782x9722",
+        "servicePhone": "800282961"
+    },
+    "birthday": "1929-05-12",
+    "ip": "150.238.241.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Suggest hundred may land. Good always road guy air direction report. Large put myself own American deal.\nOperation month fill sea general so. Six everybody better decade mission show poor.",
+        "bio": "Require point chair his. Room hold send serve explain. Believe right necessary dog any."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
