@@ -1,0 +1,25 @@
+{
+    "name": "Justin Hayes",
+    "age": 69,
+    "address": {
+        "street": "Rodriguez Green",
+        "city": "Jordanchester",
+        "state": "Massachusetts",
+        "zip": "86976"
+    },
+    "contact": {
+        "phone": "261-320-4062",
+        "servicePhone": "800973907"
+    },
+    "birthday": "1956-19-01",
+    "ip": "18.244.209.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Board couple talk dinner person value investment. Program yes approach last data then. Seat note despite.\nTogether message give able policy. Opportunity movie a clear.",
+        "bio": "Admit note they test former difficult sit stop. Rich finally become reason choose. Change interesting fall free local hour.\nPolice camera reduce themselves lot week plan. Ever western push majority."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
