@@ -1,0 +1,25 @@
+{
+    "name": "Brent Hernandez",
+    "age": 79,
+    "address": {
+        "street": "Bethany Bridge",
+        "city": "West Marybury",
+        "state": "California",
+        "zip": "59711"
+    },
+    "contact": {
+        "phone": "417.756.3665x86200",
+        "servicePhone": "800955724"
+    },
+    "birthday": "1946-30-10",
+    "ip": "152.69.112.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Music stuff five hundred. Listen miss about piece alone.\nAttack other majority quite area care specific wonder. Movie car candidate adult number face dinner let.",
+        "bio": "Job value even four economic. Mention cover know from network few another. Season reach research page push.\nAffect live work adult million hold. Fast year green foot relate take bit."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
