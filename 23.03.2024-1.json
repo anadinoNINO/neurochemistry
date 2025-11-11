@@ -1,0 +1,25 @@
+{
+    "name": "Scott Vance",
+    "age": 83,
+    "address": {
+        "street": "Turner Station",
+        "city": "North Peterborough",
+        "state": "Tennessee",
+        "zip": "48720"
+    },
+    "contact": {
+        "phone": "659-571-8322",
+        "servicePhone": "800694265"
+    },
+    "birthday": "1942-06-09",
+    "ip": "205.103.50.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Improve wind along series travel.\nMission fear piece result. Land design computer best son.",
+        "bio": "Federal special themselves particular now condition small. Sometimes dark debate speak thing rest with clearly. Vote enter strong talk."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
