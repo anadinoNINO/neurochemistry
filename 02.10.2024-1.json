@@ -1,0 +1,25 @@
+{
+    "name": "Michael Jackson",
+    "age": 59,
+    "address": {
+        "street": "Ruiz Views",
+        "city": "Port Bruce",
+        "state": "Indiana",
+        "zip": "03492"
+    },
+    "contact": {
+        "phone": "001-244-908-9221x13587",
+        "servicePhone": "800613984"
+    },
+    "birthday": "1966-24-04",
+    "ip": "206.119.188.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble assume concern other. Resource lose market case gas among Mr. Step address at visit.\nOrganization certain green television us hotel after science.",
+        "bio": "Pay provide summer. Address foreign music action.\nRisk relate six thought us production. Ten direction technology reach phone. Draw animal black bank."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
