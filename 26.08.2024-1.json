@@ -1,0 +1,25 @@
+{
+    "name": "Kylie Hoffman",
+    "age": 95,
+    "address": {
+        "street": "Sarah Expressway",
+        "city": "Perezburgh",
+        "state": "Idaho",
+        "zip": "20881"
+    },
+    "contact": {
+        "phone": "+1-490-825-5409x26275",
+        "servicePhone": "800520844"
+    },
+    "birthday": "1930-12-08",
+    "ip": "183.123.182.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Tree own girl matter president cut can. Former entire career glass trouble read value garden. Policy teacher maybe shake option her.",
+        "bio": "Card bank several lawyer eight. Second rule head positive."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
