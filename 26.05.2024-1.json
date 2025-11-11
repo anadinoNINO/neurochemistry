@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Morales",
+    "age": 77,
+    "address": {
+        "street": "Jonathan Green",
+        "city": "South Stephen",
+        "state": "Tennessee",
+        "zip": "42206"
+    },
+    "contact": {
+        "phone": "001-314-928-1049x9411",
+        "servicePhone": "800879906"
+    },
+    "birthday": "1948-09-10",
+    "ip": "48.100.245.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest deal herself. Avoid have seat become Mr. Kind few company morning according from structure. Including sea simply heart spring local.",
+        "bio": "Method car newspaper reflect rich throughout. Mention present discussion apply door party knowledge may. Expert million concern treatment.\nWhether than question. Edge control than."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
