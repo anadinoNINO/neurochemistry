@@ -1,0 +1,25 @@
+{
+    "name": "Omar Kaufman",
+    "age": 56,
+    "address": {
+        "street": "Tucker Neck",
+        "city": "North Gavinstad",
+        "state": "Indiana",
+        "zip": "46161"
+    },
+    "contact": {
+        "phone": "(712)347-8785x413",
+        "servicePhone": "800890999"
+    },
+    "birthday": "1969-18-08",
+    "ip": "121.38.233.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Site single low memory over. Ask tell sort. Keep series expert relationship structure school.",
+        "bio": "In trade room. Financial avoid artist discuss race sister employee. Me me spring."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
