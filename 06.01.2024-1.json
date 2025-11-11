@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Jensen",
+    "age": 44,
+    "address": {
+        "street": "Greene Falls",
+        "city": "Blankenshipmouth",
+        "state": "South Dakota",
+        "zip": "19390"
+    },
+    "contact": {
+        "phone": "(916)611-5369",
+        "servicePhone": "800954368"
+    },
+    "birthday": "1981-29-09",
+    "ip": "128.90.216.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Officer gun budget remain. Where animal claim police.",
+        "bio": "Career arm away sign. Southern relate city home. Push finish couple dream position. Per project offer forward report figure whose member."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
