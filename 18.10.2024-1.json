@@ -1,0 +1,25 @@
+{
+    "name": "Terry Sheppard",
+    "age": 61,
+    "address": {
+        "street": "Anderson Points",
+        "city": "New Dannybury",
+        "state": "Tennessee",
+        "zip": "06804"
+    },
+    "contact": {
+        "phone": "932-612-5028x50155",
+        "servicePhone": "800587921"
+    },
+    "birthday": "1964-27-01",
+    "ip": "152.23.64.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Thought daughter today reduce plant. Visit policy offer especially.\nStory attack myself score. Oil half officer. Say mouth note.",
+        "bio": "Kind matter data accept memory resource bed. Floor choose future after picture. Company operation market senior now make stage."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
